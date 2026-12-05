@@ -1,0 +1,33 @@
+Frine Launcher - Proprietary Software License
+Version 0.1.0
+
+Copyright (c) 2026 AminYT. All rights reserved.
+
+This software, including its source code, design, artwork and documentation
+(the "Software"), is the private property of the copyright holder. No license
+or right is granted except as stated here.
+
+You may NOT, without prior written permission from the copyright holder:
+  1. copy, reproduce, or redistribute the Software or any part of it;
+  2. modify, adapt, translate, or create derivative works of it;
+  3. sell, sublicense, rent, lease, or publish it;
+  4. reverse engineer, decompile, or disassemble it, except where applicable
+     law expressly permits this despite this restriction;
+  5. remove or alter any copyright, trademark, or licensing notice.
+
+Permitted use: the copyright holder may grant named individuals written
+permission to run the Software for personal use. Such permission is revocable.
+
+THIRD-PARTY COMPONENTS: the Software links against open-source libraries
+(see THIRD-PARTY.md). They remain under their own licenses; nothing here
+changes those terms.
+
+"Minecraft" is a trademark of Mojang Synergies AB / Microsoft. Frine Launcher
+is not affiliated with, endorsed by, or sponsored by Mojang or Microsoft.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. TO THE MAXIMUM EXTENT PERMITTED BY LAW THE COPYRIGHT HOLDER IS NOT
+LIABLE FOR ANY CLAIM OR DAMAGES ARISING FROM ITS USE.
+
+This is a plain-language template, not legal advice. Have a lawyer review it
+before you distribute builds.

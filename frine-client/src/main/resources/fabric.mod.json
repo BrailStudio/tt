@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "frine",
+  "version": "${version}",
+  "name": "Frine Client",
+  "description": "In-game menu, HUD tools and voice chat bundled with Frine Launcher.",
+  "authors": ["AminYT"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.frine.client.FrineClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
