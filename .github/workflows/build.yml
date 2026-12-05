@@ -19,11 +19,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      # This repository currently has no package-lock.json.
+      # Do not enable setup-node's npm cache until a lockfile is committed.
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 20
-          cache: npm
 
       - name: Set up Rust
         uses: dtolnay/rust-toolchain@stable
@@ -32,7 +33,7 @@ jobs:
         uses: Swatinem/rust-cache@v2
         with:
           workspaces: |
-            src-tauri -> target
+            src-tauri -> src-tauri/target
 
       - name: Install frontend dependencies
         run: npm install
